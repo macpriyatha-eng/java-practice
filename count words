@@ -1,0 +1,12 @@
+public class Main {
+    public static void main(String[] args) {
+
+        String str = "Java is a programming language";
+
+        String[] words = str.trim().split("\\s+");
+
+        int count = words.length;
+
+        System.out.println("Word Count = " + count);
+    }
+}
